@@ -4,8 +4,8 @@ A full-stack web application that runs a fitness gym end to end — members,
 memberships, attendance, payments, and financial reporting — built with a
 React front-end and a PHP/MySQL REST back-end.
 
-> Architected and built by Marco Andrei R. Belen — system design, relational
-> database, REST API, and React UI.
+> Team project for school. Marco Andrei R. Belen did most of the work: system
+> design, relational database, REST API, and React UI.
 
 ## Overview
 Fitness Synergy replaces the disconnected spreadsheets and manual logs most
